@@ -18,7 +18,7 @@
   "dependencies": {
     "chrome-launcher": "^1.1.0",
     "lighthouse": "^13.0.3",
-    "puppeteer": "^25.0.4"
+    "puppeteer": "^26.0.0"
     ,"autocannon": "^8.0.0"
   }
 }
